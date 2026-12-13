@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #050816;
+            color: white;
+            font-family: Arial, sans-serif;
+
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .nova-app {
+            width: 900px;
+            height: 650px;
+
+            background: #0b1020;
+            border: 1px solid #26345c;
+            border-radius: 18px;
+
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .header {
+            padding: 20px;
+            border-bottom: 1px solid #26345c;
+        }
+
+        .header h1 {
+            font-size: 24px;
+        }
+
+        .header p {
+            color: #8d99b8;
+            margin-top: 5px;
+        }
+
+        .chat {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .message {
+            margin-bottom: 15px;
+            padding: 12px 16px;
+
+            max-width: 75%;
+            border-radius: 12px;
+
+            line-height: 1.5;
+        }
+
+        .nova {
+            background: #141d38;
+            border: 1px solid #26345c;
+        }
+
+        .user {
+            background: #1c3155;
+            margin-left: auto;
+        }
+
+        .input-area {
+            display: flex;
+            gap: 10px;
+
+            padding: 15px;
+            border-top: 1px solid #26345c;
+        }
+
+        input {
+            flex: 1;
+
+            padding: 14px;
+            border-radius: 10px;
+
+            border: 1px solid #26345c;
+            background: #080d1c;
+            color: white;
+
+            outline: none;
+        }
+
+        button {
+            padding: 14px 22px;
+
+            border: none;
+            border-radius: 10px;
+
+            background: #3559a8;
+            color: white;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #426ac0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="nova-app">
+
+        <div class="header">
+            <h1>◉ NOVA</h1>
+            <p>Personal AI Assistant</p>
+        </div>
+
+        <div class="chat" id="chat">
+
+            <div class="message nova">
+                Hello. I am NOVA. How can I help you?
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Talk to NOVA..."
+            >
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="../core/nova.js"></script>
+
+</body>
+</html>
